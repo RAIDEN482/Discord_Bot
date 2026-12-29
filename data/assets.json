@@ -1,0 +1,95 @@
+{
+    "transparent": [
+        "https://www.cleanpng.com/",
+        "https://www.pngtree.com/",
+        "https://www.purepng.com/"
+    ],
+    "images": [
+        "https://unsplash.com/",
+        "https://pixabay.com/",
+        "https://www.pexels.com/",
+        "https://archive.org/"
+    ],
+    "vectors": [
+        "https://www.svgrepo.com/",
+        "https://www.flaticon.com/",
+        "https://www.freepik.com/"
+    ],
+    "icons": [
+        "https://icons8.com/",
+        "https://phosphoricons.com/",
+        "https://heroicons.com/"
+    ],
+    "sounds": [
+        "https://freesound.org/",
+        "https://www.zapsplat.com/",
+        "https://mixkit.co/free-sound-effects/"
+    ],
+    "videos": [
+        "https://mixkit.co/free-stock-video/",
+        "https://www.pexels.com/videos/",
+        "https://coverr.co/"
+    ],
+    "fonts": [
+        "https://fonts.google.com/",
+        "https://www.dafont.com/",
+        "https://www.fontsquirrel.com/"
+    ],
+    "mockups": [
+        "https://www.freepik.com/free-photos-vectors/mockup",
+        "https://mockupworld.co/",
+        "https://www.pixeden.com/free-design-web-resources",
+        "https://www.ls.graphics/free-mockups",
+        "https://www.anthonyboyd.graphics/"
+    ],
+    "inspiration": [
+        "https://www.pinterest.com/",
+        "https://dribbble.com/",
+        "https://www.behance.net/",
+        "https://graphicriver.net/free-files",
+        "https://www.awwwards.com/",
+        "https://land-book.com/"
+    ],
+    "3d": [
+        "https://sketchfab.com/features/free-3d-models",
+        "https://www.turbosquid.com/Search/3D-Models/free",
+        "https://free3d.com/",
+        "https://www.cgtrader.com/free-3d-models",
+        "https://polyhaven.com/"
+    ],
+    "qr": [
+        "https://www.qr-code-generator.com/",
+        "https://qrcode-monkey.com/",
+        "https://www.the-qrcode-generator.com/",
+        "https://goqr.me/"
+    ],
+    "free software": [
+        "https://www.gimp.org/",
+        "https://www.getpaint.net/",
+        "https://libresprite.github.io/",
+        "https://krita.org/",
+        "https://inkscape.org/",
+        "https://www.blender.org/",
+        "https://www.darktable.org/",
+        "https://obsproject.com/",
+        "https://kdenlive.org/",
+        "https://www.davinciresolve.com/",
+        "https://handbrake.fr/",
+        "https://www.shotcut.org/",
+        "https://www.blackmagicdesign.com/products/fusion/",
+        "https://www.autodesk.com/products/meshmixer/overview",
+        "https://www.freecadweb.org/",
+        "https://www.wings3d.com/",
+        "https://www.photopea.com/"
+    ],
+    "game assets": [
+        "https://itch.io/game-assets/free",
+        "https://opengameart.org/",
+        "https://kenney.nl/assets",
+        "https://craftpix.net/freebies/",
+        "https://www.spriters-resource.com/",
+        "https://lospec.com/palette-list",
+        "https://lospec.com/pixel-art-scaler",
+        "https://itch.io/tools/free"
+    ]
+}
